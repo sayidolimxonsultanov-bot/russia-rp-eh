@@ -1,0 +1,10 @@
+{
+  "name": "russia-rp-eh-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official website for Russia RP | EH",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
